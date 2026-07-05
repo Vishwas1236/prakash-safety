@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prakash Safety & Environment Solutions | Wholesaler Faridabad</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brandDark: '#0F172A',
+                        brandRed: '#DC2626',
+                        brandRedHover: '#B91C1C',
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased min-h-screen flex flex-col">
+
+    <div class="bg-brandDark text-slate-300 text-xs py-2.5 px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-2 border-b border-slate-800">
+        <div class="flex flex-wrap justify-center sm:justify-start gap-4">
+            <span><i class="fa-solid fa-location-dot text-brandRed mr-1"></i> Near Gangaram Dawata Mandir, Dabua Gaon, Sector 21, Faridabad</span>
+            <a href="tel:+919717895591" class="hover:text-white transition-colors"><i class="fa-solid fa-phone text-brandRed mr-1"></i> +91 97178 95591</a>
+            <a href="mailto:psesfbd@gmail.com" class="hover:text-white transition-colors"><i class="fa-solid fa-envelope text-brandRed mr-1"></i> psesfbd@gmail.com</a>
+        </div>
+        <div class="flex items-center gap-2">
+            <span class="bg-slate-800 px-2.5 py-0.5 rounded text-slate-400 font-semibold border border-slate-700"><i class="fa-solid fa-shield-halved text-emerald-500 mr-1"></i> Certified Wholesale Supplier</span>
+        </div>
+    </div>
+
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur shadow-md border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex justify-between items-center">
+            
+            <button onclick="switchView('home')" class="flex items-center gap-3 text-left focus:outline-none group">
+                <div class="bg-brandRed text-white p-2.5 rounded-xl shadow-md group-hover:scale-105 transition-transform">
+                    <i class="fa-solid fa-fire-extinguisher text-2xl"></i>
+                </div>
+                <div>
+                    <span class="block text-lg font-black text-slate-900 tracking-tight leading-none uppercase">Prakash Safety</span>
+                    <span class="block text-[10px] font-bold text-slate-500 uppercase tracking-widest mt-0.5">&amp; Environment Solutions</span>
+                </div>
+            </button>
+
+            <nav class="hidden md:flex items-center gap-8 font-bold text-slate-600 text-sm">
+                <button onclick="switchView('home')" id="link-home" class="nav-tab text-brandRed transition-colors">Home</button>
+                <button onclick="switchView('about')" id="link-about" class="nav-tab hover:text-brandRed transition-colors">About Us</button>
+                <button onclick="switchView('products')" id="link-products" class="nav-tab hover:text-brandRed transition-colors">Environment &amp; Safety Products</button>
+                <button onclick="switchView('contact')" id="link-contact" class="nav-tab hover:text-brandRed transition-colors">Contact / Order Desk</button>
+                <button onclick="switchView('products')" class="bg-brandRed text-white px-4 py-2 rounded-lg font-bold hover:bg-brandRedHover shadow-md transition-all">Order Bulk</button>
+            </nav>
+
+            <button id="drawer-toggle" class="md:hidden text-slate-800 focus:outline-none p-2 rounded-lg hover:bg-slate-100">
+                <i class="fa-solid fa-bars-staggered text-2xl" id="drawer-icon"></i>
+            </button>
+        </div>
+
+        <div id="mobile-drawer" class="hidden md:hidden bg-white border-t border-slate-100 px-4 py-4 space-y-2 shadow-inner">
+            <button onclick="switchView('home')" class="block w-full text-left py-2 px-3 rounded-lg hover:bg-slate-50 font-bold text-slate-700">Home</button>
+            <button onclick="switchView('about')" class="block w-full text-left py-2 px-3 rounded-lg hover:bg-slate-50 font-bold text-slate-700">About Us</button>
+            <button onclick="switchView('products')" class="block w-full text-left py-2 px-3 rounded-lg hover:bg-slate-50 font-bold text-slate-700">Environment &amp; Safety Products</button>
+            <button onclick="switchView('contact')" class="block w-full text-left py-2 px-3 rounded-lg hover:bg-slate-50 font-bold text-slate-700">Contact / Order Desk</button>
+            <button onclick="switchView('products')" class="block w-full text-center bg-brandRed text-white py-2.5 rounded-lg font-bold">Browse Wholesale Catalog</button>
+        </div>
+    </header>
+
+    <main class="flex-grow">
+
+        <div id="view-home" class="page-view">
+            <section class="relative bg-gradient-to-br from-slate-950 via-slate-900 to-slate-800 text-white py-20 lg:py-28 overflow-hidden">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                        <span class="inline-flex items-center gap-2 bg-red-500/10 text-red-400 border border-red-500/20 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">
+                            <i class="fa-solid fa-circle text-[8px] animate-pulse"></i> Certified Industrial Distribution
+                        </span>
+                        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight text-white">
+                            High-Pressure Fire Hose Pipes &amp; Environmental Safety Systems
+                        </h1>
+                        <p class="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto lg:mx-0">
+                            Prakash Safety &amp; Environment Solutions is your trusted bulk supplier in Faridabad. We deliver high-grade fire combat infrastructure and certified personal protection equipment directly to industrial plants and contractors.
+                        </p>
+                        <div class="flex flex-col sm:flex-row justify-center lg:justify-start gap-4 pt-2">
+                            <button onclick="switchView('products')" class="bg-brandRed text-white text-center px-8 py-3.5 rounded-xl font-bold hover:bg-brandRedHover shadow-lg shadow-red-600/20 transition-all text-sm">
+                                <i class="fa-solid fa-boxes-stacked mr-2"></i> Browse Wholesale Catalog
+                            </button>
+                            <button onclick="switchView('contact')" class="bg-slate-800 text-slate-200 border border-slate-700 text-center px-8 py-3.5 rounded-xl font-bold hover:bg-slate-700 transition-all text-sm">
+                                Request Custom Callback
+                            </button>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-5 grid grid-cols-2 gap-4">
+                        <div class="bg-white/5 backdrop-blur-sm border border-white/10 p-5 rounded-xl">
+                            <i class="fa-solid fa-fire text-brandRed text-2xl mb-2"></i>
+                            <div class="text-xl font-black text-white">Fire Hose</div>
+                            <div class="text-[10px] text-slate-400 font-bold uppercase tracking-wider mt-0.5">Wholesale Hub</div>
+                        </div>
+                        <div class="bg-white/5 backdrop-blur-sm border border-white/10 p-5 rounded-xl">
+                            <i class="fa-solid fa-seedling text-emerald-400 text-2xl mb-2"></i>
+                            <div class="text-xl font-black text-white">Environment</div>
+                            <div class="text-[10px] text-slate-400 font-bold uppercase tracking-wider mt-0.5">Safety Mitigation</div>
+                        </div>
+                        <div class="bg-white/5 backdrop-blur-sm border border-white/10 p-5 rounded-xl">
+                            <i class="fa-solid fa-truck-ramp-box text-amber-400 text-2xl mb-2"></i>
+                            <div class="text-xl font-black text-white">Bulk Trading</div>
+                            <div class="text-[10px] text-slate-400 font-bold uppercase tracking-wider mt-0.5">High Capacity</div>
+                        </div>
+                        <div class="bg-white/5 backdrop-blur-sm border border-white/10 p-5 rounded-xl">
+                            <i class="fa-solid fa-map-location text-sky-400 text-2xl mb-2"></i>
+                            <div class="text-xl font-black text-white">Faridabad</div>
+                            <div class="text-[10px] text-slate-400 font-bold uppercase tracking-wider mt-0.5">Central Warehouse</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="py-16 bg-white">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                    <h2 class="text-2xl font-black text-slate-900 uppercase">Core Supply Inventory Categories</h2>
+                    <div class="h-1 w-12 bg-brandRed mx-auto mt-3 rounded-full"></div>
+                    <p class="text-sm text-slate-500 mt-2 max-w-xl mx-auto">Explore premium security assets engineered for compliance and high performance in risky settings.</p>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mt-10">
+                        <div onclick="switchView('products')" class="p-6 bg-slate-50 rounded-xl border border-slate-100 hover:border-brandRed cursor-pointer transition-all group">
+                            <div class="w-12 h-12 bg-red-100 text-brandRed rounded-lg flex items-center justify-center text-xl mx-auto group-hover:scale-110 transition-transform"><i class="fa-solid fa-droplet"></i></div>
+                            <h3 class="font-bold text-slate-900 mt-4 text-base">Fire Fighting Infrastructure</h3>
+                            <p class="text-xs text-slate-500 mt-2">Reinforced Rubber Lined (RRL) delivery hoses, specialized wall cabinets, nozzles, and auto-extinguishers.</p>
+                        </div>
+                        <div onclick="switchView('products')" class="p-6 bg-slate-50 rounded-xl border border-slate-100 hover:border-brandRed cursor-pointer transition-all group">
+                            <div class="w-12 h-12 bg-emerald-100 text-emerald-600 rounded-lg flex items-center justify-center text-xl mx-auto group-hover:scale-110 transition-transform"><i class="fa-solid fa-user-shield"></i></div>
+                            <h3 class="font-bold text-slate-900 mt-4 text-base">Personal Protective Gear (PPE)</h3>
+                            <p class="text-xs text-slate-500 mt-2">Adjustable ratchet safety helmets, vulcanized chemical-resistant gumboots, and emergency eye-wash installations.</p>
+                        </div>
+                        <div onclick="switchView('products')" class="p-6 bg-slate-50 rounded-xl border border-slate-100 hover:border-brandRed cursor-pointer transition-all group">
+                            <div class="w-12 h-12 bg-amber-100 text-amber-600 rounded-lg flex items-center justify-center text-xl mx-auto group-hover:scale-110 transition-transform"><i class="fa-solid fa-traffic-light"></i></div>
+                            <h3 class="font-bold text-slate-900 mt-4 text-base">Road &amp; Site Security Logistics</h3>
+                            <p class="text-xs text-slate-500 mt-2">Wide-angle distortion-free convex mirrors, solar reflective yard stud markers, and industrial lane caution equipment.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <div id="view-about" class="page-view hidden py-16 bg-white">
+            <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+                <div class="text-center">
+                    <span class="text-xs font-bold uppercase tracking-wider text-brandRed bg-red-50 border border-red-100 px-2.5 py-1 rounded">Enterprise Core Profile</span>
+                    <h2 class="text-3xl font-black text-slate-900 mt-3">Prakash Safety &amp; Environment Solutions</h2>
+                    <div class="h-1 w-12 bg-brandRed mx-auto mt-3 rounded-full"></div>
+                </div>
+
+                <div class="text-slate-600 leading-relaxed space-y-4 text-sm sm:text-base">
+                    <p>
+                        Based in the industrial zone of Faridabad, Haryana, <strong>Prakash Safety &amp; Environment Solutions</strong> operates as a leading bulk distributor and high-volume trader of industrial security hardware and risk mitigation networks. 
+                    </p>
+                    <p>
+                        Our primary warehouse is strategically located <strong>Near Gangaram Dawata Mandir, Dabua Gaon, Sector 21, Faridabad</strong>, allowing us to manage smooth logistics and rapid dispatch schedules for manufacturing units and large construction pipelines.
+                    </p>
+                    <p>
+                        Under reliable corporate oversight, we guarantee that all supplied catalog components—from heavy-duty Canvas Fire Pipes to emergency chemical eyewash infrastructure—meet legal safety criteria and testing standards.
+                    </p>
+                </div>
+
+                <div class="bg-slate-50 p-5 rounded-xl border border-slate-200 flex flex-col sm:flex-row items-center gap-4">
+                    <div class="bg-brandRed text-white p-3 rounded-lg text-2xl"><i class="fa-solid fa-warehouse"></i></div>
+                    <div class="text-center sm:text-left">
+                        <h4 class="font-bold text-slate-900 text-sm">Centralized Storage &amp; Fleet Operations</h4>
+                        <p class="text-xs text-slate-500 mt-0.5">Located at Dabua Gaon, Sector 21, providing instant fulfillment access across NCR shipping links.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="view-products" class="page-view hidden py-16 bg-slate-50">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="flex flex-col lg:flex-row justify-between items-start lg:items-end gap-4 border-b border-slate-200 pb-5 mb-8">
+                    <div>
+                        <h2 class="text-2xl font-black text-slate-900 uppercase">Environment &amp; Safety Catalog</h2>
+                        <p class="text-xs text-slate-500 mt-0.5">Select a category below to browse items. Click "Place Order" to open the order configuration desk instantly.</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 text-xs font-bold" id="catalog-filter-tabs">
+                        <button onclick="applyCatalogFilter('all')" class="filter-btn active bg-brandRed text-white px-3.5 py-2 rounded-lg shadow-sm transition-colors">All Products</button>
+                        <button onclick="applyCatalogFilter('fire')" class="filter-btn bg-white hover:bg-slate-100 border border-slate-200 text-slate-700 px-3.5 py-2 rounded-lg transition-colors">Fire Fighting</button>
+                        <button onclick="applyCatalogFilter('ppe')" class="filter-btn bg-white hover:bg-slate-100 border border-slate-200 text-slate-700 px-3.5 py-2 rounded-lg transition-colors">PPE Protection</button>
+                        <button onclick="applyCatalogFilter('road')" class="filter-btn bg-white hover:bg-slate-100 border border-slate-200 text-slate-700 px-3.5 py-2 rounded-lg transition-colors">Road &amp; Site Safety</button>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" id="catalog-grid-root">
+                    
+                    <div class="product-item bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow" data-category="fire">
+                        <div class="p-5 space-y-2.5">
+                            <span class="text-[10px] uppercase font-black text-brandRed bg-red-50 border border-red-100 px-2 py-0.5 rounded">Fire Equipment</span>
+                            <h3 class="text-sm font-black text-slate-900 leading-tight">Reinforced Rubber Lined (RRL) Hose Pipe</h3>
+                            <p class="text-xs text-slate-500 leading-relaxed">Controlled percolating delivery system. Built for high pressure. Standard 22.5 meter length layout format.</p>
+                            <div class="text-[11px] text-slate-600 bg-slate-50 p-2.5 rounded border border-slate-100 space-y-0.5">
+                                <div><strong>Diameter Dimensions:</strong> 65mm Standard</div>
+                                <div><strong>Baseline MOQ Tier:</strong> 10 Pieces</div>
+                            </div>
+                        </div>
+                        <div class="p-4 bg-slate-50 border-t border-slate-100 flex items-center justify-between">
+                            <span class="text-xs font-black text-slate-900">₹15,000 <span class="text-[10px] text-slate-400 font-normal">/Unit</span></span>
+                            <button onclick="triggerProductOrder('RRL Hose Pipe (65mm Standard)')" class="bg-brandRed hover:bg-brandRedHover text-white text-[11px] font-bold px-3 py-1.5 rounded transition-colors"><i class="fa-solid fa-cart-arrow-down mr-1"></i> Place Order</button>
+                        </div>
+                    </div>
+
+                    <div class="product-item bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow" data-category="fire">
+                        <div class="p-5 space-y-2.5">
+                            <span class="text-[10px] uppercase font-black text-brandRed bg-red-50 border border-red-100 px-2 py-0.5 rounded">Fire Equipment</span>
+                            <h3 class="text-sm font-black text-slate-900 leading-tight">Mild Steel Wall Fire Hose Box</h3>
+                            <p class="text-xs text-slate-500 leading-relaxed">Heavy-gauge storage deployment casing with anti-corrosive powder finish designed for exterior yard environments.</p>
+                            <div class="text-[11px] text-slate-600 bg-slate-50 p-2.5 rounded border border-slate-100 space-y-0.5">
+                                <div><strong>Build Type:</strong> Dual-Door Wall Mount</div>
+                                <div><strong>Lock Profile:</strong> Tamperproof Catch Mech</div>
+                            </div>
+                        </div>
+                        <div class="p-4 bg-slate-50 border-t border-slate-100 flex items-center justify-between">
+                            <span class="text-xs font-black text-slate-900">₹1,750 <span class="text-[10px] text-slate-400 font-normal">/Unit</span></span>
+                            <button onclick="triggerProductOrder('Mild Steel Fire Hose Box')" class="bg-brandRed hover:bg-brandRedHover text-white text-[11px] font-bold px-3 py-1.5 rounded transition-colors"><i class="fa-solid fa-cart-arrow-down mr-1"></i> Place Order</button>
+                        </div>
+                    </div>
+
+                    <div class="product-item bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow" data-category="fire">
+                        <div class="p-5 space-y-2.5">
+                            <span class="text-[10px] uppercase font-black text-brandRed bg-red-50 border border-red-100 px-2 py-0.5 rounded">Fire Equipment</span>
+                            <h3 class="text-sm font-black text-slate-900 leading-tight">Modular ABC Automatic Extinguisher</h3>
+                            <p class="text-xs text-slate-500 leading-relaxed">Ceiling overhead containment capsule filled with clean powder. Triggers automatically via temperature sensors.</p>
+                            <div class="text-[11px] text-slate-600 bg-slate-50 p-2.5 rounded border border-slate-100 space-y-0.5">
+                                <div><strong>Sensor Threshold:</strong> 68°C Thermal Bulb</div>
+                                <div><strong>Application:</strong> Network &amp; Server Rooms</div>
+                            </div>
+                        </div>
+                        <div class="p-4 bg-slate-50 border-t border-slate-100 flex items-center justify-between">
+                            <span class="text-xs font-black text-slate-900">₹3,500 <span class="text-[10px] text-slate-400 font-normal">/Unit</span></span>
+                            <button onclick="triggerProductOrder('Modular ABC Auto Extinguisher')" class="bg-brandRed hover:bg-brandRedHover text-white text-[11px] font-bold px-3 py-1.5 rounded transition-colors"><i class="fa-solid fa-cart-arrow-down mr-1"></i> Place Order</button>
+                        </div>
+                    </div>
+
+                    <div class="product-item bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow" data-category="ppe">
+                        <div class="p-5 space-y-2.5">
+                            <span class="text-[10px] uppercase font-black text-emerald-600 bg-emerald-50 border border-emerald-100 px-2 py-0.5 rounded">PPE Protection</span>
+                            <h3 class="text-sm font-black text-slate-900 leading-tight">Industrial Safety Helmet PN521</h3>
+                            <p class="text-xs text-slate-500 leading-relaxed">High-density structural impact helmet equipped with a premium manual perimeter adjustment ratchet system.</p>
+                            <div class="text-[11px] text-slate-600 bg-slate-50 p-2.5 rounded border border-slate-100 space-y-0.5">
+                                <div><strong>Harness Style:</strong> Ratchet Dial Comfort</div>
+                                <div><strong>Wholesale MOQ:</strong> 500 Piece Lot Orders</div>
+                            </div>
+                        </div>
+                        <div class="p-4 bg-slate-50 border-t border-slate-100 flex items-center justify-between">
+                            <span class="text-xs font-black text-slate-900">₹180 <span class="text-[10px] text-slate-400 font-normal">/Piece</span></span>
+                            <button onclick="triggerProductOrder('Safety Helmet PN521 Ratchet')" class="bg-brandRed hover:bg-brandRedHover text-white text-[11px] font-bold px-3 py-1.5 rounded transition-colors"><i class="fa-solid fa-cart-arrow-down mr-1"></i> Place Order</button>
+                        </div>
+                    </div>
+
+                    <div class="product-item bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow" data-category="ppe">
+                        <div class="p-5 space-y-2.5">
+                            <span class="text-[10px] uppercase font-black text-emerald-600 bg-emerald-50 border border-emerald-100 px-2 py-0.5 rounded">PPE Protection</span>
+                            <h3 class="text-sm font-black text-slate-900 leading-tight">Foot &amp; Hand Eye Wash Station</h3>
+                            <p class="text-xs text-slate-500 leading-relaxed">Emergency safety shower unit configuration. Instant site activation via hand plates and foot floor bars.</p>
+                            <div class="text-[11px] text-slate-600 bg-slate-50 p-2.5 rounded border border-slate-100 space-y-0.5">
+                                <div><strong>Plumbing:</strong> Heavy Anti-Corrosive Coat</div>
+                                <div><strong>Valves:</strong> Fast-flow Stay-open Type</div>
+                            </div>
+                        </div>
+                        <div class="p-4 bg-slate-50 border-t border-slate-100 flex items-center justify-between">
+                            <span class="text-xs font-black text-slate-900">₹5,500 <span class="text-[10px] text-slate-400 font-normal">/Unit</span></span>
+                            <button onclick="triggerProductOrder('Foot & Hand Eye Wash Station')" class="bg-brandRed hover:bg-brandRedHover text-white text-[11px] font-bold px-3 py-1.5 rounded transition-colors"><i class="fa-solid fa-cart-arrow-down mr-1"></i> Place Order</button>
+                        </div>
+                    </div>
+
+                    <div class="product-item bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow" data-category="ppe">
+                        <div class="p-5 space-y-2.5">
+                            <span class="text-[10px] uppercase font-black text-emerald-600 bg-emerald-50 border border-emerald-100 px-2 py-0.5 rounded">PPE Protection</span>
+                            <h3 class="text-sm font-black text-slate-900 leading-tight">Bata Industrial Heavy Gumboots</h3>
+                            <p class="text-xs text-slate-500 leading-relaxed">Authentic BATA branded waterproof heavy industrial PVC boots. Offers solid penetration defense layouts.</p>
+                            <div class="text-[11px] text-slate-600 bg-slate-50 p-2.5 rounded border border-slate-100 space-y-0.5">
+                                <div><strong>Material Layer:</strong> Vulcanized PVC</div>
+                                <div><strong>Ideal For:</strong> Manufacturing &amp; Wet Zones</div>
+                            </div>
+                        </div>
+                        <div class="p-4 bg-slate-50 border-t border-slate-100 flex items-center justify-between">
+                            <span class="text-xs font-black text-slate-900">₹520 <span class="text-[10px] text-slate-400 font-normal">/Pair</span></span>
+                            <button onclick="triggerProductOrder('Bata Heavy Duty Gumboots')" class="bg-brandRed hover:bg-brandRedHover text-white text-[11px] font-bold px-3 py-1.5 rounded transition-colors"><i class="fa-solid fa-cart-arrow-down mr-1"></i> Place Order</button>
+                        </div>
+                    </div>
+
+                    <div class="product-item bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow" data-category="road">
+                        <div class="p-5 space-y-2.5">
+                            <span class="text-[10px] uppercase font-black text-amber-600 bg-amber-50 border border-amber-100 px-2 py-0.5 rounded">Road Safety</span>
+                            <h3 class="text-sm font-black text-slate-900 leading-tight">Industrial 60cm Convex Mirror</h3>
+                            <p class="text-xs text-slate-500 leading-relaxed">Wide-angle perspective mirror mapping blind structural corners. Premium scratch-resistant polycarbonate lens.</p>
+                            <div class="text-[11px] text-slate-600 bg-slate-50 p-2.5 rounded border border-slate-100 space-y-0.5">
+                                <div><strong>Chassis Material:</strong> Pure ABS Orange Frame</div>
+                                <div><strong>Coverage Field:</strong> 130-degree Panoramic</div>
+                            </div>
+                        </div>
+                        <div class="p-4 bg-slate-50 border-t border-slate-100 flex items-center justify-between">
+                            <span class="text-xs font-black text-slate-900">₹2,850 <span class="text-[10px] text-slate-400 font-normal">/Unit</span></span>
+                            <button onclick="triggerProductOrder('Industrial 60cm Convex Mirror')" class="bg-brandRed hover:bg-brandRedHover text-white text-[11px] font-bold px-3 py-1.5 rounded transition-colors"><i class="fa-solid fa-cart-arrow-down mr-1"></i> Place Order</button>
+                        </div>
+                    </div>
+
+                    <div class="product-item bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow" data-category="road">
+                        <div class="p-5 space-y-2.5">
+                            <span class="text-[10px] uppercase font-black text-amber-600 bg-amber-50 border border-amber-100 px-2 py-0.5 rounded">Road Safety</span>
+                            <h3 class="text-sm font-black text-slate-900 leading-tight">Solar Photovoltaic Road Studs</h3>
+                            <p class="text-xs text-slate-500 leading-relaxed">Heavy-duty warning ground markers that self-charge via solar energy. Built to handle heavy factory shipping traffic.</p>
+                            <div class="text-[11px] text-slate-600 bg-slate-50 p-2.5 rounded border border-slate-100 space-y-0.5">
+                                <div><strong>Power Unit:</strong> Internal Solar Panel</div>
+                                <div><strong>Installation:</strong> Anchor Stem Foundation</div>
+                            </div>
+                        </div>
+                        <div class="p-4 bg-slate-50 border-t border-slate-100 flex items-center justify-between">
+                            <span class="text-xs font-black text-slate-900">₹950 <span class="text-[10px] text-slate-400 font-normal">/Piece</span></span>
+                            <button onclick="triggerProductOrder('Solar Anchored Road Studs')" class="bg-brandRed hover:bg-brandRedHover text-white text-[11px] font-bold px-3 py-1.5 rounded transition-colors"><i class="fa-solid fa-cart-arrow-down mr-1"></i> Place Order</button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <div id="view-contact" class="page-view hidden py-16 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                    
+                    <div class="lg:col-span-5 space-y-6">
+                        <div>
+                            <h2 class="text-2xl font-black text-slate-900 uppercase">Procurement Order Desk</h2>
+                            <p class="text-xs text-slate-500 mt-1 leading-relaxed">
+                                Fill out your sourcing parameters below. Submitting this form secures your inquiry details, routes a record to our backup email vault, and generates a WhatsApp message layout ready to dispatch to our line.
+                            </p>
+                        </div>
+
+                        <div class="space-y-3.5 text-xs sm:text-sm">
+                            <div class="p-4 bg-slate-50 rounded-xl border border-slate-200 flex items-start gap-3.5">
+                                <div class="text-brandRed text-lg mt-0.5"><i class="fa-solid fa-map-location-dot"></i></div>
+                                <div>
+                                    <h4 class="font-bold text-slate-950">Warehouse Distribution Center</h4>
+                                    <p class="text-slate-600 mt-0.5 text-xs leading-relaxed">Ground Floor, 707/2864, 33 Feet Road,<br>Sanjay Colony, Near Gangaram Dawata Mandir,<br>Dabua Gaon, Sector 21, Faridabad, Haryana - 121005</p>
+                                </div>
+                            </div>
+                            <div class="p-4 bg-slate-50 rounded-xl border border-slate-200 flex items-start gap-3.5">
+                                <div class="text-brandRed text-lg mt-0.5"><i class="fa-solid fa-mobile-button"></i></div>
+                                <div>
+                                    <h4 class="font-bold text-slate-950">Direct Phone Support Channels</h4>
+                                    <p class="text-slate-600 mt-0.5 text-xs">Primary Logistics: +91 97178 95591</p>
+                                    <p class="text-slate-600 text-xs">Order Desk WhatsApp: +91 79034 54763</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-amber-50 border-l-4 border-amber-500 p-4 rounded-r-xl text-xs">
+                            <div class="flex gap-2.5">
+                                <i class="fa-solid fa-circle-exclamation text-amber-600 mt-0.5"></i>
+                                <div>
+                                    <h5 class="font-black text-amber-900 uppercase tracking-wide">Automated Gateway Notice</h5>
+                                    <p class="text-amber-700 mt-1 leading-relaxed">Orders are simultaneously transmitted to the main desk on **79034 54763** and the secure email tracking directory **psesfbd@gmail.com**.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-7 bg-slate-50 p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-sm">
+                        <h3 class="text-base font-black text-slate-900 mb-5 flex items-center gap-2">
+                            <i class="fa-solid fa-paste text-brandRed"></i> Sourcing Order Specifications
+                        </h3>
+
+                        <div id="form-alert-msg" class="hidden mb-4 p-4 rounded-xl text-xs font-bold"></div>
+
+                        <form id="corporateOrderForm" onsubmit="executeOrderManifestDispatch(event)" class="space-y-4 text-xs sm:text-sm">
+                            
+                            <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
+                            <input type="hidden" name="subject" value="New Sourcing Request - Prakash Safety & Environment Solutions">
+                            <input type="hidden" name="from_name" value="PSES Sourcing Portal">
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-600 uppercase mb-1">Company / Purchaser Name *</label>
+                                    <input type="text" name="Client_Name" id="order-client-name" required class="w-full bg-white border border-slate-300 rounded-lg px-3 py-2.5 outline-none focus:ring-2 focus:ring-brandRed transition-all">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-600 uppercase mb-1">Contact Phone Number *</label>
+                                    <input type="tel" name="Client_Phone" id="order-client-phone" required placeholder="10-digit mobile phone" class="w-full bg-white border border-slate-300 rounded-lg px-3 py-2.5 outline-none focus:ring-2 focus:ring-brandRed transition-all">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 uppercase mb-1">Target Product Line Item *</label>
+                                <select name="Target_Product" id="order-target-item" required class="w-full bg-white border border-slate-300 rounded-lg px-3 py-2.5 outline-none focus:ring-2 focus:ring-brandRed text-slate-700 font-bold transition-all">
+                                    <option value="" disabled selected>Select an explicit product line</option>
+                                    <option value="RRL Hose Pipe (65mm Standard)">Reinforced Rubber Lined (RRL) Hose Pipe</option>
+                                    <option value="Mild Steel Fire Hose Box">Mild Steel Fire Hose Box</option>
+                                    <option value="Modular ABC Auto Extinguisher">Modular ABC Automatic Extinguisher</option>
+                                    <option value="Safety Helmet PN521 Ratchet">Safety Helmet PN521 Ratchet</option>
+                                    <option value="Foot & Hand Eye Wash Station">Foot &amp; Hand Eye Wash Station</option>
+                                    <option value="Bata Heavy Duty Gumboots">Bata Heavy Duty Gumboots</option>
+                                    <option value="Industrial 60cm Convex Mirror">Industrial 60cm Convex Mirror</option>
+                                    <option value="Solar Anchored Road Studs">Solar Anchored Road Studs</option>
+                                    <option value="Custom General Sourcing Request">Other Custom Bulk Safety Items</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-bold text-slate-600 uppercase mb-1">Order Volumes & Sourcing Details *</label>
+                                <textarea name="Sourcing_Details" id="order-target-msg" required rows="4" placeholder="Please type your required quantities, sizing layouts, specific deadlines, and target delivery address..." class="w-full bg-white border border-slate-300 rounded-lg px-3 py-2.5 outline-none focus:ring-2 focus:ring-brandRed transition-all resize-none"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full bg-brandRed hover:bg-brandRedHover text-white py-3.5 rounded-lg font-black shadow-md transition-all flex items-center justify-center gap-2 text-sm uppercase tracking-wider">
+                                <i class="fa-solid fa-truck-loading"></i> Complete &amp; Dispatch Order Manifest
+                            </button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="bg-brandDark text-slate-500 text-xs py-8 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-4 text-center md:text-left">
+            <div>
+                <p class="font-black text-slate-200 text-sm tracking-wider uppercase">Prakash Safety &amp; Environment Solutions</p>
+                <p class="mt-0.5 text-slate-400">Enterprise Logistics Infrastructure Pipeline &bull; Faridabad, Haryana</p>
+                <p class="text-[10px] text-slate-600 mt-1">&copy; 2026 Procurement Systems Gateway. All rights reserved.</p>
+            </div>
+            <div class="flex flex-col sm:flex-row gap-3 text-slate-400 bg-slate-900 border border-slate-800 px-4 py-2.5 rounded-xl font-bold">
+                <span><i class="fa-solid fa-whatsapp text-emerald-500 mr-1"></i> WhatsApp Desk: 79034 54763</span>
+                <span class="hidden sm:inline text-slate-700">|</span>
+                <span><i class="fa-solid fa-envelope text-brandRed mr-1"></i> Mail: psesfbd@gmail.com</span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // --- 1. MULTI-PAGE VIEW CONTROLLER LOGIC ---
+        function switchView(targetViewId) {
+            // Hide all active view panels
+            document.querySelectorAll('.page-view').forEach(panel => {
+                panel.classList.add('hidden');
+            });
+
+            // Reveal the designated target view element
+            document.getElementById(`view-${targetViewId}`).classList.remove('hidden');
+
+            // Reset navigation tab focus configurations
+            document.querySelectorAll('.nav-tab').forEach(tab => {
+                tab.classList.remove('text-brandRed');
+                tab.classList.add('hover:text-brandRed');
+            });
+
+            // Set state on selected header tab element
+            const chosenTab = document.getElementById(`link-${targetViewId}`);
+            if (chosenTab) {
+                chosenTab.classList.add('text-brandRed');
+                chosenTab.classList.remove('hover:text-brandRed');
+            }
+
+            // Collapse drawer overlay menu context automatically
+            document.getElementById('mobile-drawer').classList.add('hidden');
+            document.getElementById('drawer-icon').className = 'fa-solid fa-bars-staggered text-2xl';
+
+            // Smoothly snap screen view tracking metrics back to top axis coordinates
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // --- 2. MOBILE HAMBURGER TOGGLE ACTIONS ---
+        document.getElementById('drawer-toggle').addEventListener('click', () => {
+            const drawerMenu = document.getElementById('mobile-drawer');
+            const drawerIcon = document.getElementById('drawer-icon');
+            drawerMenu.classList.toggle('hidden');
+
+            if (drawerMenu.classList.contains('hidden')) {
+                drawerIcon.className = 'fa-solid fa-bars-staggered text-2xl';
+            } else {
+                drawerIcon.className = 'fa-solid fa-xmark text-2xl';
+            }
+        });
+
+        // --- 3. DYNAMIC INVENTORY FILTRATION MOTOR ---
+        function applyCatalogFilter(categoryFlag) {
+            // Read adjust filter navigation component highlighting metrics
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.classList.remove('active', 'bg-brandRed', 'text-white', 'shadow-sm');
+                btn.classList.add('bg-white', 'hover:bg-slate-100', 'text-slate-700', 'border', 'border-slate-200');
+            });
+
+            const firingTab = event.currentTarget;
+            firingTab.classList.add('active', 'bg-brandRed', 'text-white', 'shadow-sm');
+            firingTab.classList.remove('bg-white', 'hover:bg-slate-100', 'text-slate-700', 'border', 'border-slate-200');
+
+            // Execute actual element visibility toggling logic loops
+            document.querySelectorAll('.product-item').forEach(item => {
+                if (categoryFlag === 'all' || item.getAttribute('data-category') === categoryFlag) {
+                    item.style.display = 'flex';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+
+        // --- 4. ITEM SELECTION ROUTING INTERACTION ---
+        function triggerProductOrder(productStringName) {
+            // Auto inject dynamic choice into matching selector node input location
+            document.getElementById('order-target-item').value = productStringName;
+            
+            // Re-route framework viewport focus directly into ordering form matrix
+            switchView('contact');
+
+            // Trigger focused cursor alignment properties inside data input area
+            setTimeout(() => {
+                document.getElementById('order-target-msg').focus();
+            }, 600);
+        }
+
+        // --- 5. SYSTEM FOR ADVANCED MULTI-CHANNEL DISPATCH GATEWAY (EMAIL + WHATSAPP) ---
+        function executeOrderManifestDispatch(e) {
+            e.preventDefault();
+
+            const feedbackAlert = document.getElementById('form-alert-msg');
+            const buyerName = document.getElementById('order-client-name').value.trim();
+            const buyerPhone = document.getElementById('order-client-phone').value.trim();
+            const chosenItem = document.getElementById('order-target-item').value;
+            const buyerRequirements = document.getElementById('order-target-msg').value.trim();
+
+            // Run standard domestic validation checks on contact strings
+            const phoneTestRegex = /^[6-9]\d{9}$/;
+            if (!phoneTestRegex.test(buyerPhone)) {
+                feedbackAlert.className = "mb-4 p-4 rounded-xl text-xs font-bold bg-red-100 text-red-800 border border-red-200";
+                feedbackAlert.innerHTML = '<i class="fa-solid fa-circle-exclamation mr-1"></i> Error: Please input a valid 10-digit Indian Mobile Contact Number.';
+                feedbackAlert.classList.remove('hidden');
+                return;
+            }
+
+            // A. CONSTRUCT WHATSAPP PAYLOAD STRUCTURE & ROUTE
+            const lineBreakSpace = "%0A";
+            const boldMarker = "*";
+            
+            const whatsappStringPayload = 
+                `*PRAKASH SAFETY & ENVIRONMENT SOLUTIONS*` + lineBreakSpace +
+                `*NEW INDUSTRIAL SOURCING ORDER REQ*` + lineBreakSpace + lineBreakSpace +
+                `• *Purchaser Name:* ${buyerName}` + lineBreakSpace +
+                `• *Contact Phone:* +91 ${buyerPhone}` + lineBreakSpace +
+                `• *Selected Item:* ${chosenItem}` + lineBreakSpace +
+                `• *Sourcing Specifications:* ${buyerRequirements}`;
+
+            const phoneGatewayEndpoint = "7903454763";
+            const trackingWhatsAppUrl = `https://wa.me/${phoneGatewayEndpoint}?text=${whatsappStringPayload}`;
+
+            // B. DISPATCH ASYNC SECURE AJAX BACKGROUND EMAIL TRACK via Web3Forms API
+            feedbackAlert.className = "mb-4 p-4 rounded-xl text-xs font-bold bg-blue-100 text-blue-800 border border-blue-200";
+            feedbackAlert.innerHTML = '<i class="fa-solid fa-spinner animate-spin mr-1"></i> Processing Order Manifest and synchronization loops...';
+            feedbackAlert.classList.remove('hidden');
+
+            const dynamicFormElement = document.getElementById('corporateOrderForm');
+            const dataPackagePayload = new FormData(dynamicFormElement);
+
+            fetch('https://api.web3forms.com/submit', {
+                method: 'POST',
+                body: dataPackagePayload
+            })
+            .then(async (response) => {
+                let dataResult = await response.json();
+                if (dataResult.success) {
+                    // Update state upon successfully validating email dispatch records
+                    feedbackAlert.className = "mb-4 p-4 rounded-xl text-xs font-bold bg-green-100 text-green-800 border border-green-200";
+                    feedbackAlert.innerHTML = `<i class="fa-solid fa-circle-check mr-1"></i> Success! Order logged for ${buyerName}. Opening secure WhatsApp verification window...`;
+                    
+                    // Flush existing form metrics clean
+                    dynamicFormElement.reset();
+
+                    // Launch WhatsApp redirect process
+                    setTimeout(() => {
+                        window.open(trackingWhatsAppUrl, '_blank');
+                    }, 1200);
+                } else {
+                    // Throw fallbacks if access keys or endpoints are configured incorrectly
+                    throw new Error(dataResult.message);
+                }
+            })
+            .catch(error => {
+                // Handle fallback exceptions gracefully
+                feedbackAlert.className = "mb-4 p-4 rounded-xl text-xs font-bold bg-amber-100 text-amber-800 border border-amber-200";
+                feedbackAlert.innerHTML = `<i class="fa-solid fa-triangle-exclamation mr-1"></i> Notice: Email logging queue paused. Proceeding directly via WhatsApp messaging gateway...`;
+                
+                setTimeout(() => {
+                    window.open(trackingWhatsAppUrl, '_blank');
+                }, 1500);
+            });
+        }
+    </script>
+</body>
+</html>
